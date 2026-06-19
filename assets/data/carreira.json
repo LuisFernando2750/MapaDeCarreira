@@ -1,0 +1,154 @@
+{
+  "seo": {
+    "title": "Luís Tortosa | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Luís Tortosa, com objetivos profissionais, trilha de aprendizagem, habilidades, idiomas e contatos.",
+    "author": "Luís Tortosa",
+    "canonicalUrl": "https://exemplo.com/mapa-de-carreira/"
+  },
+  "profile": {
+    "name": "Luís Tortosa",
+    "headline": "Programação, Desenvolvimento de Jogos, Desenvolvimento Web ",
+    "photo": "assets/images/profile.jpg",
+    "photoAlt": "Foto profissional de Luís Fernando",
+    "summary": "Tenho experiencia em desenvolvimento web, participei de projetos que transformaram ideias em soluções digitais e agora organizo meu mapa de carreira com foco em aprendizagem contínua, colaboração e impacto profissional.",
+    "cvUrl": "#"
+  },
+  "contacts": [
+    {
+      "label": "luisfernando150405@gmail.com",
+      "url": "luisfernando150405@gmail.com"
+    },
+    {
+      "label": "linkedin.com/in/luisftortosa",
+      "url": "https://www.linkedin.com/in/luisftortosa/"
+    },
+    {
+      "label": "github.com/LuisFernando2750",
+      "url": "https://github.com/LuisFernando2750"
+    }
+  ],
+  "careerSteps": [
+    {
+      "title": "Desenvolvedor Junior",
+      "description": "Consolidar fundamentos de desenvolvimento web, aprimorar meus conhecimentos tanto na área do Front-end quanto no Back-end, versionamento, acessibilidade, lógica de programação e boas práticas de comunicação em equipe.",
+      "softSkills": [
+        "Comunicação clara para pedir ajuda e registrar aprendizados.",
+        "Disciplina e responsabilidade para continuar estudando.",
+        "Organização para estudar, praticar e acompanhar tarefas.",
+        "Curiosidade para investigar problemas e testar soluções."
+      ],
+      "roadmap": [
+        "HTML semântico",
+        "CSS responsivo",
+        "JavaScript",
+        "Python",
+        "Git e GitHub",
+        "Acessibilidade"
+      ]
+    },
+    {
+      "title": "Desenvolvedor Pleno",
+      "description": "Atuar com mais autonomia, participar de decisões tecnicas e entregar funcionalidades com qualidade, melhorar conhecimento em Bancos de dados e em orientação a objetos, testes e documentação.",
+      "softSkills": [
+        "Responsabilidade sobre entregas e prazos combinados.",
+        "Colaboração em revisões de código e planejamento.",
+        "Capacidade de explicar escolhas técnicas para diferentes públicos."
+      ],
+      "roadmap": [
+        "React",
+        "Node.js",
+        "APIs",
+        "Testes automatizados",
+        "Banco de dados"
+      ]
+    },
+    {
+      "title": "Desenvolvedor Sênior",
+      "description": "Contribuir para padrões de arquitetura, orientar pessoas em desenvolvimento e apoiar a tomada de decisão técnica com base em dados e contexto.",
+      "softSkills": [
+        "Mentoria com escuta ativa e feedback construtivo.",
+        "Priorização entre impacto, custo, risco e aprendizado.",
+        "Visão sistêmica sobre produto, pessoas e tecnologia.",
+        "Comunicação assertiva para poder instruir desenvolvedores novos"
+      ],
+      "roadmap": [
+        "Arquitetura de software",
+        "Cloud",
+        "Observabilidade",
+        "Seguranca"
+      ]
+    },
+    {
+      "title": "Desenvolvedor de Jogos",
+      "description": "Atuar com autonomia, criar, projetar e prototipar a ideia, entregar funcionalidades com qualidade, aplicar conhecimento em orientação a objetos, testar e aprimorar continuamente a ideia.",
+      "softSkills": [
+        "Responsabilidade para com o projeto.",
+        "Revisões de código.",
+        "Trabalho em equipe para um bom desenvolvimento."
+      ],
+      "roadmap": [
+        "Java",
+        "Python",
+        "Design",
+        "Modelagem 3D",
+        "Orientação a objetos"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Frontend",
+      "skills": [
+        {
+          "name": "HTML, CSS e JavaScript",
+          "level": 70
+        },
+        {
+          "name": "React",
+          "level": 60
+        }
+      ]
+    },
+    {
+      "title": "Backend e dados",
+      "skills": [
+        {
+          "name": "Node.js e APIs",
+          "level": 50
+        },
+        {
+          "name": "SQL",
+          "level": 40
+        },
+        {
+          "name": "Python",
+          "level": 65
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Git",
+    "Comunicação",
+    "Documentação",
+    ""
+  ],
+  "languages": [
+    {
+      "name": "Portugues",
+      "level": "Nativo"
+    },
+    {
+      "name": "Ingles",
+      "level": "Fluente"
+    },
+    {
+      "name": "Espanhol",
+      "level": "Intermediário"
+    },
+    {
+      "name": "Japonês",
+      "level": "Iniciante"
+    }
+  ]
+}
